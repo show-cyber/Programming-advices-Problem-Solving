@@ -1,3 +1,9 @@
+/*
+ File: problem_08_calendar.cpp
+ Description: A calendar exercise using dates, leap years, and formatted output.
+ Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
+*/
+
 #include <iostream>
 #include <string>
 #include <cmath>

@@ -12,8 +12,10 @@ Mohamed AbuHadhud
 
 ## Repository Structure
 
-- `Prb Solving 2/` – Contains exercises on arrays, vectors, calculator logic, enum usage, and small programming challenges.
-- `Prb Solving 3/` – Includes a numbered set of problem-solving files such as `prb1.cpp`, `prb2.cpp`, `prb10.cpp`, `prb39.cpp`, and others.
+- `problem_solving_2/` – Contains exercises on arrays, vectors, calculator logic, enum usage, and small programming challenges.
+- `problem_solving_3/` – Includes a numbered set of problem-solving files such as `prb1.cpp`, `prb2.cpp`, `prb10.cpp`, `prb39.cpp`, and others.
+- `problem_solving_4/` – Contains additional problem-solving exercises, including `problem_08_calendar.cpp`.
+- `projects/` – Contains larger C++ project exercises, including `client_account_manager.cpp`.
 
 ## Topics Covered
 
@@ -35,7 +37,8 @@ Mohamed AbuHadhud
 - `SimpleMachin.cpp`
 - `ScisorPaperStonGame.cpp`
 - `FindPassFromAAAtoZZZ.cpp`
-- `project1.cpp`
+- `problem_solving_4/problem_08_calendar.cpp`
+- `projects/client_account_manager.cpp`
 
 ## How to Run
 
@@ -46,7 +49,7 @@ Mohamed AbuHadhud
 Example:
 
 ```bash
-g++ filename.cpp -o output
+g++ -std=c++17 filename.cpp -o output
 ./output
 ```
 
