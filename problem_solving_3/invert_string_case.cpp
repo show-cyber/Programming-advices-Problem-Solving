@@ -1,5 +1,5 @@
 /*
- File: prb28.cpp
+ File: invert_string_case.cpp
  Description: A small algorithmic exercise in C++.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

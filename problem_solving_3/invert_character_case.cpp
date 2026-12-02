@@ -1,5 +1,5 @@
 /*
- File: prb27.cpp
+ File: invert_character_case.cpp
  Description: A practice file for learning C++ fundamentals.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

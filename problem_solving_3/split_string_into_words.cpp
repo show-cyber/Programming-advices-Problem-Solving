@@ -1,5 +1,5 @@
 /*
- File: prb37.cpp
+ File: split_string_into_words.cpp
  Description: A general C++ exercise for practicing problem solving.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

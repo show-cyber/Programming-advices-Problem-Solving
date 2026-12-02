@@ -1,5 +1,5 @@
 /*
- File: prb11.cpp
+ File: compare_matrix_sums.cpp
  Description: A C++ exercise focused on loops and conditions.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

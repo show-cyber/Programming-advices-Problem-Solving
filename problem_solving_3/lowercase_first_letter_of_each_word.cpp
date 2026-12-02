@@ -1,6 +1,6 @@
 /*
- File: prb23.cpp
- Description: A vector and string-related challenge.
+ File: lowercase_first_letter_of_each_word.cpp
+ Description: A C++ exercise focused on arrays and logic.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -14,17 +14,23 @@ string ReadString(){
     getline(cin , text);
     return text;
 }
-void FindFirstLetterOfWords(string text){
+string FindFirstLetterOfWords(string text){
     bool Isfirstletter = true ;
     for (int x = 0 ; x < text.length() ; x++){
         if (text[x] != ' ' && Isfirstletter){
-            cout <<text[x] <<endl;
+            
+            text[x] = tolower(text[x]);
+            
         }
         Isfirstletter = (text[x] == ' ' ? true : false);
     }
+    return text;
+}
+void PrintStringWitchUpperLetters(string text){
+    cout << "\nString after conversion : "<<endl;
+    cout << text ;
 }
 int main(){
-    string text;
-    FindFirstLetterOfWords(ReadString());
+    PrintStringWitchUpperLetters(FindFirstLetterOfWords(ReadString()));
     return 0;
 }

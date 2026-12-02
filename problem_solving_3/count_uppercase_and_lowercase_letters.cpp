@@ -1,5 +1,5 @@
 /*
- File: prb29.cpp
+ File: count_uppercase_and_lowercase_letters.cpp
  Description: A C++ challenge designed to improve logic skills.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

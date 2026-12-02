@@ -1,5 +1,5 @@
 /*
- File: prb45.cpp
+ File: serialize_client_record.cpp
  Description: A beginner exercise exploring input and output logic.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

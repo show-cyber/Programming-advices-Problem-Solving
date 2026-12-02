@@ -1,5 +1,5 @@
 /*
- File: prb21.cpp
+ File: fibonacci_sequence.cpp
  Description: A beginner exercise for practicing C++ basics.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

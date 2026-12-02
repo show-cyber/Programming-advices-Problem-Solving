@@ -13,8 +13,8 @@ Mohamed AbuHadhud
 ## Repository Structure
 
 - `problem_solving_2/` – Contains exercises on arrays, vectors, calculator logic, enum usage, and small programming challenges.
-- `problem_solving_3/` – Includes a numbered set of problem-solving files such as `prb1.cpp`, `prb2.cpp`, `prb10.cpp`, `prb39.cpp`, and others.
-- `problem_solving_4/` – Contains additional problem-solving exercises, including `problem_08_calendar.cpp`.
+- `problem_solving_3/` – Includes descriptively named matrix, string, sequence, and client-record exercises.
+- `problem_solving_4/` – Contains descriptively named date and calendar exercises, including `problem_08_calendar.cpp`.
 - `projects/` – Contains larger C++ project exercises, including `client_account_manager.cpp`.
 
 ## Topics Covered

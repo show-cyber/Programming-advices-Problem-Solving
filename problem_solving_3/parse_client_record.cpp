@@ -1,5 +1,5 @@
 /*
- File: prb46.cpp
+ File: parse_client_record.cpp
  Description: A problem-solving task for learning practical C++ coding.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

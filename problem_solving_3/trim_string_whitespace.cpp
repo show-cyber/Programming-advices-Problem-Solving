@@ -1,5 +1,5 @@
 /*
- File: prb39.cpp
+ File: trim_string_whitespace.cpp
  Description: A string and data-processing exercise in C++.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

@@ -1,5 +1,5 @@
 /*
- File: prb6.cpp
+ File: ordered_matrix.cpp
  Description: A short C++ training challenge for beginners.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

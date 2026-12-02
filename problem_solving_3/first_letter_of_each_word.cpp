@@ -1,6 +1,6 @@
 /*
- File: prb24.cpp
- Description: A basic problem involving data processing and output.
+ File: first_letter_of_each_word.cpp
+ Description: A vector and string-related challenge.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -14,23 +14,17 @@ string ReadString(){
     getline(cin , text);
     return text;
 }
-string FindFirstLetterOfWords(string text){
+void FindFirstLetterOfWords(string text){
     bool Isfirstletter = true ;
     for (int x = 0 ; x < text.length() ; x++){
         if (text[x] != ' ' && Isfirstletter){
-            
-            text[x] = toupper(text[x]);
-            
+            cout <<text[x] <<endl;
         }
         Isfirstletter = (text[x] == ' ' ? true : false);
     }
-    return text;
-}
-void PrintStringWitchUpperLetters(string text){
-    cout << "\nString after conversion : "<<endl;
-    cout << text ;
 }
 int main(){
-    PrintStringWitchUpperLetters(FindFirstLetterOfWords(ReadString()));
+    string text;
+    FindFirstLetterOfWords(ReadString());
     return 0;
 }

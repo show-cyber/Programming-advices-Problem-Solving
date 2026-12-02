@@ -1,6 +1,6 @@
 /*
- File: prb25.cpp
- Description: A C++ exercise focused on arrays and logic.
+ File: capitalize_first_letter_of_each_word.cpp
+ Description: A basic problem involving data processing and output.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -19,7 +19,7 @@ string FindFirstLetterOfWords(string text){
     for (int x = 0 ; x < text.length() ; x++){
         if (text[x] != ' ' && Isfirstletter){
             
-            text[x] = tolower(text[x]);
+            text[x] = toupper(text[x]);
             
         }
         Isfirstletter = (text[x] == ' ' ? true : false);

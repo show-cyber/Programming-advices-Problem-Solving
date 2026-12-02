@@ -1,6 +1,6 @@
 /*
- File: prb10.cpp
- Description: A beginner-level challenge in the problem-solving series.
+ File: middle_row_and_column_of_matrix.cpp
+ Description: A small C++ program for practicing fundamentals.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -28,15 +28,16 @@ void PrintFirstMatrix(int array1[3][3]) {
 		}
 	}
 }
-void PrintSumOfMatrix(int array1[3][3]){
-    cout << "\nSum Of Matrix Is : "<<endl;
-    int Counter  = 0;
+void PrintMidleRowAndColone(int array1[3][3]){
+    cout << "\nMiddle Colone Of Matrix Is : "<<endl;
     for (int a = 0 ; a<= 2 ;a++){ // row
-        for (int x = 0 ; x<= 2 ; x++){
-            Counter = Counter + array1[a][x];
-        }
+        cout << setfill('0')<<setw(2)<<array1[1][a] <<"    ";    
     }
-    cout << Counter;
+    cout <<endl;
+    cout << "Middle Row Of Matrix Is : "<<endl;
+    for (int a = 0 ; a<= 2 ;a++){ // row
+        cout << setfill('0')<<setw(2)<<array1[a][1] <<"    ";    
+    }
 }
 int main()
 {
@@ -45,6 +46,6 @@ int main()
 	
 	FirstMatrix(array1);
 	PrintFirstMatrix(array1);
-	PrintSumOfMatrix(array1);
+	PrintMidleRowAndColone(array1);
 	return 0;
 }

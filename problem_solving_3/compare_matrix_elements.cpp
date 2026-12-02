@@ -1,6 +1,6 @@
 /*
- File: prb8.cpp
- Description: A logic exercise using conditions and loops.
+ File: compare_matrix_elements.cpp
+ Description: A simple training file for problem solving.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -36,7 +36,7 @@ void SecondMatrix(int array2[3][3]) {
 	}
 }
 void PrintSecondMatrix(int array2[3][3]) {
-	cout << "\nMatrix2 :"<<endl;
+	cout << "\n\nMatrix2 :"<<endl;
 	for (int x = 0 ; x <= 2 ; x++) {
 		cout <<endl;
 		for (int a = 0 ; a<= 2 ; a++) {
@@ -44,20 +44,16 @@ void PrintSecondMatrix(int array2[3][3]) {
 		}
 	}
 }
-void MultipleMatrixs(int array1[3][3],int array2[3][3],int array3[3][3]){
-    for(int a = 0 ; a <= 2;a++){
-        for (int x = 0 ; x<= 2 ;x++){
-            array3[a][x] = array1[a][x] * array2[a][x];
+void CompareMatrixs(int array1[3][3],int array2[3][3]){
+    int Counter  = 0;
+    int Counter2 = 0;
+    for (int a = 0 ; a<= 2 ;a++){
+        for (int x = 0 ; x<= 2 ; x++){
+            if (array1[x][a] != array2[x][a]){
+                cout << "\nMatrix Are Not equal :("<<endl;
+                return;
+            }
         }
-    }
-}
-void PrintTheMultipleOfMatrixs(int array3[3][3]){
-    cout << "\nThe Multiple Of Matrixes is : "<<endl;
-    for(int a = 0 ; a <= 2;a++){
-        for (int x = 0 ; x<= 2 ;x++){
-            cout << setfill('0') << setw(2) << array3[a][x] <<"    ";
-        }
-        cout <<endl;
     }
 }
 int main()
@@ -65,12 +61,11 @@ int main()
 	srand((unsigned)time(NULL));
 	int array1[3][3];
 	int array2[3][3];
-	int array3[3][3];
+	
 	FirstMatrix(array1);
 	PrintFirstMatrix(array1);
 	SecondMatrix(array2);
 	PrintSecondMatrix(array2);
-	MultipleMatrixs(array1,array2,array3);
-	PrintTheMultipleOfMatrixs(array3);
+	CompareMatrixs(array1,array2);
 	return 0;
 }

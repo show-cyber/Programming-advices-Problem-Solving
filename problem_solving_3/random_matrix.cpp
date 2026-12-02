@@ -1,5 +1,5 @@
 /*
- File: prb1.cpp
+ File: random_matrix.cpp
  Description: A simple problem-solving exercise in C++.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

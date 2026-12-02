@@ -1,6 +1,6 @@
 /*
- File: prb2.cpp
- Description: A beginner problem based on logic and flow control.
+ File: matrix_column_sums.cpp
+ Description: A basic C++ exercise focused on logic and output.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -19,20 +19,20 @@ void FillArray(int array[3][3]) {
 		}
 	}
 }
-void SumOfRows(int array[3][3],int RowCounter[3]) {
-	int RowSum = 0;
-	for (int x = 0 ; x <= 2 ; x++) {
-		for (int a = 0 ; a<=2; a++) {
-			RowSum = RowSum +array[x][a];
-		}
-		RowCounter[x]= RowSum;
-		RowSum = 0;
+void SumOfColones(int array[3][3],int ColonesCounter[3]) {
+	int ColonesSum = 0;
+	for (int x = 0 ; x<= 2 ; x++){
+	    for (int a = 0 ; a <= 2 ;a++){
+	        ColonesSum = ColonesSum + array[a][x];
+	    }
+		ColonesCounter[x]= ColonesSum;
+		ColonesSum = 0;
 	}
 }
-void PrintSumOfRows(int RowCounter[3]) {
-	cout << "\nThe Following is the sum of each row in the matrix :"<<endl;
+void PrintSumOfColones(int RowCounter[3]) {
+	cout << "\nThe Following is the sum of each Colone in the matrix :"<<endl;
 	for (int a = 0 ; a <= 2 ; a++) {
-		cout <<setw(5) <<"   Row   "<< a << " : "<< RowCounter[a] <<endl;
+		cout <<setw(5) <<"   Colone   "<< a << " : "<< RowCounter[a] <<endl;
 	}
 }
 int main()
@@ -40,7 +40,7 @@ int main()
 	srand((unsigned)time(NULL));
 	int array[3][3];
 	FillArray(array);
-	int RowCounter[3];
+	int ColonesCounter[3];
 	cout << "The Array Is : "<<endl;
 	for (int x = 0 ; x <= 2 ; x++) {
 		cout <<endl;
@@ -48,7 +48,7 @@ int main()
 			cout <<setw(5)<<array[x][a];
 		}
 	}
-	SumOfRows(array,RowCounter);
-	PrintSumOfRows(RowCounter);
+	SumOfColones(array,ColonesCounter);
+	PrintSumOfColones(ColonesCounter);
 	return 0;
 }

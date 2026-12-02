@@ -1,6 +1,6 @@
 /*
- File: prb15.cpp
- Description: A logic-based C++ challenge.
+ File: sparse_matrix_check.cpp
+ Description: A practical C++ exercise for learning syntax and flow.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -30,15 +30,15 @@ void PrintFirstMatrix(int array1[3][3]) {
 }
 void searcheMatrixs(int array1[3][3]){
     int Counter  = 0;
-    int num;
-    cout << "\nWhat Number You Want to searche for ? "<<endl;
-    cin >> num;
+    int Counter2 = 0;
     for (int a = 0 ; a<= 2 ;a++){
         for (int x = 0 ; x<= 2 ; x++){
-            if (array1[x][a] == num) Counter++;
+            if (array1[x][a] == 0)Counter++;
+            else Counter2++;
         }
     }
-    cout << "the Number "<<num << " has been repeted "<< Counter << " Times";
+    if (Counter > Counter2) cout << "\nIts a spare matrix."<<endl;
+    else cout << "\nIts Not a spare matrix."<<endl;
 }
 int main()
 {

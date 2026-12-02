@@ -1,5 +1,5 @@
 /*
- File: prb26.cpp
+ File: convert_string_case.cpp
  Description: A problem-solving task with input and output logic.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

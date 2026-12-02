@@ -1,5 +1,5 @@
 /*
- File: prb47.cpp
+ File: save_client_records_to_file.cpp
  Description: A logic exercise involving strings and program flow.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */

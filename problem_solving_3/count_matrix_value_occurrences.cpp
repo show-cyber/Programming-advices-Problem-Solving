@@ -1,6 +1,6 @@
 /*
- File: prb16.cpp
- Description: A practical C++ exercise for learning syntax and flow.
+ File: count_matrix_value_occurrences.cpp
+ Description: A logic-based C++ challenge.
  Purpose: This program was written to practice C++ logic, problem solving, and coding fundamentals.
 */
 
@@ -30,15 +30,15 @@ void PrintFirstMatrix(int array1[3][3]) {
 }
 void searcheMatrixs(int array1[3][3]){
     int Counter  = 0;
-    int Counter2 = 0;
+    int num;
+    cout << "\nWhat Number You Want to searche for ? "<<endl;
+    cin >> num;
     for (int a = 0 ; a<= 2 ;a++){
         for (int x = 0 ; x<= 2 ; x++){
-            if (array1[x][a] == 0)Counter++;
-            else Counter2++;
+            if (array1[x][a] == num) Counter++;
         }
     }
-    if (Counter > Counter2) cout << "\nIts a spare matrix."<<endl;
-    else cout << "\nIts Not a spare matrix."<<endl;
+    cout << "the Number "<<num << " has been repeted "<< Counter << " Times";
 }
 int main()
 {
